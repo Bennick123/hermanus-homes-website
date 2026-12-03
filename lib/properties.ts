@@ -1411,7 +1411,7 @@ rates_md: |
   R3200 p/n (Minimum 2 nights)
 
   **Cleaning fee**
-  R2200 per stay
+  R1800 per stay
 policies_md: |
   Pets: Not allowed
 
