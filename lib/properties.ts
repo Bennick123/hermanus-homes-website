@@ -2240,7 +2240,7 @@ title: "Green Street, Blue View"
 slug: "green-street-blue-view"
 area: "Onrus"
 address: "29 Green Street, Onrus River"
-badge: "10% off stays of 5+ nights, 1 to 17 December 2026"
+badge: "Special offer: 10% off stays of 5+ nights until 17 December"
 sleeps: 6
 beds: 3
 baths: 4
@@ -2301,7 +2301,7 @@ amenities:
   - Fire extinguisher
   - Private entrance
 rates_md: |
-  **Special: 1 to 17 December 2026**
+  **Special offer until 17 December 2026**
   10% discount for stays of 5 nights or more
 
   **Peak**
@@ -2332,7 +2332,7 @@ policies_md: |
 ---
 
 ## Description
-**Special offer: 10% discount for stays of 5 nights or more between 1 and 17 December 2026.**
+**Special offer: 10% discount for stays of 5 nights or more, until 17 December 2026.**
 
 Green Street, Blue View is a double-storey family home on the Peninsula in Onrus River, about a five minute walk from Onrus beach and the child-friendly lagoon. There is plenty of room for a family or two couples travelling together, with three bedrooms and four bathrooms.
 

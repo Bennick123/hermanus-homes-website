@@ -80,7 +80,7 @@ export default function Home() {
               href="/stays/green-street-blue-view"
               className="inline-block bg-amber-400 text-gray-900 text-sm font-semibold px-4 py-2 rounded-full hover:bg-amber-300 transition-colors"
             >
-              Green Street, Blue View: 10% off 5+ nights, 1 to 17 Dec
+              Green Street, Blue View: 10% off 5+ nights until 17 Dec
             </Link>
             <Link
               href="/stays/art-deco"

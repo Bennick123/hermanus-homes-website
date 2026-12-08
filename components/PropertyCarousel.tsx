@@ -22,7 +22,7 @@ const properties = [
       "Double-storey family home on the Onrus Peninsula with sea views, an indoor braai and four bathrooms, a short walk from the beach and lagoon.",
     image: "/homes/green-street-blue-view/living-02.jpg",
     slug: "green-street-blue-view",
-    badge: "10% off 5+ nights, 1 to 17 December",
+    badge: "10% off 5+ nights until 17 December",
   },
   {
     id: 1,
