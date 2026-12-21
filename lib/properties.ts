@@ -68,16 +68,18 @@ amenities:
   - Inverter for TV during load shedding
   - Outside shower with hot water
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   **High season**
-  R4500 p/n for up to 6 guests (Minimum 10 nights over Dec/Jan)
+  R4750 p/n for up to 6 guests (Minimum 10 nights over Dec/Jan)
   +R400 p/p p/n for guests 7–10
 
   **Shoulder**
-  R3300 p/n for up to 6 guests (min 2 nights)
+  R3600 p/n for up to 6 guests (min 2 nights)
   +R400 p/p p/n for guests 7–10
 
   **Low**
-  R3000 p/n for up to 6 guests (min 2 nights)
+  R3300 p/n for up to 6 guests (min 2 nights)
   +R400 p/p p/n for guests 7–10
 
   **Cleaning fee**
@@ -168,14 +170,16 @@ amenities:
   - Secure parking
   - Outdoor seating area
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   **Peak**
-  R5900 p/n (15 December to 15 January)
+  R6500 p/n (15 December to 15 January)
 
   **Shoulder**
-  R2900 p/n (16 January to 30 April, and 1 September to 14 December)
+  R3200 p/n (16 January to 30 April, and 1 September to 14 December)
 
   **Low**
-  R2600 p/n (1 May to 31 August)
+  R2900 p/n (1 May to 31 August)
 
   Rates are for up to 6 guests. Extra guests are R400 per person per night, up to a maximum of 8.
 
@@ -240,14 +244,16 @@ amenities:
   - Excellent security
   - Bathrooms x 2
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   **Peak**
-  R4400 p/n (Minimum 10 nights)
+  R4800 p/n (Minimum 10 nights)
 
   **Shoulder**
-  R3500 p/n (Minimum 2 nights)
+  R3800 p/n (Minimum 2 nights)
 
   **Low**
-  R3000 p/n (Minimum 2 nights)
+  R3300 p/n (Minimum 2 nights)
 
   **Cleaning fee**
   R1800 per stay
@@ -312,14 +318,16 @@ amenities:
   - Good security
   - Rechargeable lights (load shedding)
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   Peak season
-  R7000 p/n (Minimum 10 nights)
+  R7700 p/n (Minimum 10 nights)
 
   Shoulder season
-  R4200 p/n (Minimum 2 nights)
+  R4600 p/n (Minimum 2 nights)
 
   Low season
-  R3200 p/n (Minimum 2 nights)
+  R3500 p/n (Minimum 2 nights)
 
   **Cleaning fee**
   R1800 per stay
@@ -388,14 +396,16 @@ amenities:
   - Fridge
   - Freezer
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   **Peak**  
-  R3000 (Minimum 10 days)
+  R3300 (Minimum 10 days)
 
   **Shoulder**  
-  R2500 (Minimum 2 nights)
+  R2800 (Minimum 2 nights)
 
   **Off Season**  
-  R2000 (Minimum 2 nights)
+  R2200 (Minimum 2 nights)
 
   **Cleaning fee**
   R1500 per stay
@@ -469,20 +479,18 @@ amenities:
   - Sparkling pool
   - Rechargeable lights
 rates_md: |
-  Peak season
-  R4800 p/n for up to 6 guests (Minimum 10 nights)
-  +R400 p/p p/n for guests 7–8
+  **2027 rates** (15 January 2027 to 15 January 2028)
 
-  1 Dec – 14 Dec
-  R3500 p/n for up to 6 guests
+  Peak season
+  R5300 p/n for up to 6 guests (Minimum 10 nights)
   +R400 p/p p/n for guests 7–8
 
   Shoulder season
-  R2900 p/n for up to 6 guests (Minimum 2 nights)
+  R3200 p/n for up to 6 guests (Minimum 2 nights)
   +R400 p/p p/n for guests 7–8
 
   Off season
-  R2600 p/n for up to 6 guests (Minimum 2 nights)
+  R2900 p/n for up to 6 guests (Minimum 2 nights)
   +R400 p/p p/n for guests 7–8
 
   **Cleaning fee**
@@ -565,14 +573,16 @@ amenities:
   - Solar geyser
   - 5kW inverter with 8 solar panels
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   **Peak season**
-  R4800 p/n (Minimum 10 nights)
+  R5300 p/n (Minimum 10 nights)
 
   **Shoulder season**
-  R2900 p/n (Minimum 2 nights)
+  R3200 p/n (Minimum 2 nights)
 
   **Off season**
-  R2600 p/n (Minimum 2 nights)
+  R2900 p/n (Minimum 2 nights)
 
   **Cleaning fee**
   R1750 per stay
@@ -657,8 +667,10 @@ amenities:
   - Air fryer
   - Weber braai
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   **Peak season**
-  R3750 p/n (Minimum 10 nights)
+  R4125 p/n (Minimum 10 nights)
 
   **Cleaning fee**
   R1500 per stay
@@ -731,14 +743,16 @@ amenities:
   - 2 bathrooms
   - Rechargeable light globes
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   **Peak season**
-  R3800 p/n (Minimum 10 nights)
+  R4200 p/n (Minimum 10 nights)
 
   **Shoulder season**
-  R3000 p/n
+  R3300 p/n
 
   **Off season**
-  R2500 p/n
+  R2700 p/n
 
   **Cleaning fee**
   R1500 per stay
@@ -790,14 +804,16 @@ amenities:
   - Torches
   - Fireplace
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   **Peak season**
-  R2600 p/n (Minimum 10 nights)
+  R2900 p/n (Minimum 10 nights)
 
   **Shoulder season**
-  R1800 p/n (Minimum 2 nights)
+  R2000 p/n (Minimum 2 nights)
 
   **Off season**
-  R1400 p/n (Minimum 2 nights)
+  R1500 p/n (Minimum 2 nights)
 
   **Cleaning fee**
   R1500 per stay
@@ -858,8 +874,10 @@ amenities:
   - Garaging for 2 cars
   - Excellent security
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   **Peak**
-  R4500 p/n (Minimum 10 days)
+  R4900 p/n (Minimum 10 days)
 
   Minimum 7 days
 
@@ -936,14 +954,16 @@ amenities:
   - Safe parking
   - Double garage
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   **Peak**
-  R4000 p/n (Minimum 10 nights)
+  R4400 p/n (Minimum 10 nights)
 
   **Shoulder**
-  R2600 p/n (Minimum 2 nights)
+  R2900 p/n (Minimum 2 nights)
 
   **Off season**
-  R2300 p/n (Minimum 2 nights)
+  R2500 p/n (Minimum 2 nights)
 
   **Cleaning fee**
   R1500 per stay
@@ -1008,14 +1028,16 @@ amenities:
   - Safe parking
   - Double garage
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   Peak
-  R4800 p/n for 6 (R400 p/p up to 10) (Minimum 10 nights)
+  R5300 p/n for 6 (R400 p/p up to 10) (Minimum 10 nights)
 
   Shoulder
-  R2900 p/n for 6 (R400 p/p up to 10) (Minimum 2 nights)
+  R3200 p/n for 6 (R400 p/p up to 10) (Minimum 2 nights)
 
   Off season
-  R2600 p/n for 6 (R400 p/p up to 10) (Minimum 2 nights)
+  R2900 p/n for 6 (R400 p/p up to 10) (Minimum 2 nights)
 
   **Cleaning fee**
   R2000 per stay
@@ -1085,14 +1107,16 @@ amenities:
   - Excellent security
   - Street parking (ample)
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   **Peak**
-  R4500 p/n (Minimum 10 nights)
+  R5000 p/n (Minimum 10 nights)
 
   **Shoulder**
-  R3900 p/n (Minimum 2 nights)
+  R4300 p/n (Minimum 2 nights)
 
   **Off season**
-  R3200 p/n (Minimum 2 nights)
+  R3500 p/n (Minimum 2 nights)
 
   **Cleaning fee**
   R2000 per stay
@@ -1165,14 +1189,16 @@ amenities:
   - Alarm system
   - Off-street parking
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   Peak
-  R7000 p/n (Minimum 10 nights)
+  R7700 p/n (Minimum 10 nights)
 
   Shoulder
-  R3500 p/n (Minimum 2 nights)
+  R3800 p/n (Minimum 2 nights)
 
   Low
-  R3200 p/n (Minimum 2 nights)
+  R3500 p/n (Minimum 2 nights)
 
   **Cleaning fee**
   R1500 per stay
@@ -1231,14 +1257,16 @@ amenities:
   - Braai facilities
   - Security system
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   **Peak**
-  R3600 p/n (Minimum stay 10 nights)
+  R4000 p/n (Minimum stay 10 nights)
 
   **Shoulder**
-  R3200 p/n (Minimum stay 2 nights)
+  R3500 p/n (Minimum stay 2 nights)
 
   **Off season**
-  R2800 p/n (Minimum stay 2 nights)
+  R3100 p/n (Minimum stay 2 nights)
 
   **Cleaning fee**
   R1500 per stay
@@ -1310,17 +1338,19 @@ amenities:
   - Braai room (indoor)
   - Garden braai area
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   Peak
-  R3400 p/n (Minimum 10 nights over Dec/Jan)
+  R3700 p/n (Minimum 10 nights over Dec/Jan)
 
   Easter Special
   R3100 p/n (3-night stay)
 
   Shoulder
-  R3200 p/n (Minimum 2 nights)
+  R3500 p/n (Minimum 2 nights)
 
   Low
-  R2500 p/n (Minimum 2 nights)
+  R2700 p/n (Minimum 2 nights)
 
   **Cleaning fee**
   R1600 per stay
@@ -1401,14 +1431,16 @@ amenities:
   - Excellent security
   - Air conditioning (main bedroom and two upstairs bedrooms)
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   Peak
-  R7000 p/n (Minimum 10 nights)
+  R7700 p/n (Minimum 10 nights)
 
   Shoulder
-  R4000 p/n (Minimum 2 nights)
+  R4400 p/n (Minimum 2 nights)
 
   Low
-  R3200 p/n (Minimum 2 nights)
+  R3520 p/n (Minimum 2 nights)
 
   **Cleaning fee**
   R1800 per stay
@@ -1473,14 +1505,16 @@ amenities:
   - Inverter
   - Security alarm
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   Peak
-  R5500 p/n (Minimum 10 nights)
+  R6000 p/n (Minimum 10 nights)
 
   Shoulder
-  R3500 p/n (Minimum 2 nights)
+  R3900 p/n (Minimum 2 nights)
 
   Off season
-  R2700 p/n (Minimum 2 nights)
+  R3000 p/n (Minimum 2 nights)
 
   **Cleaning fee**
   R1500 per stay
@@ -1559,16 +1593,18 @@ amenities:
   - Family-friendly layout
   - Quiet neighbourhood
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   Peak season
-  R4700 p/n for up to 6 guests
+  R5200 p/n for up to 6 guests
   +R400 p/p p/n for guests 7–9
 
   Shoulder season
-  R2700 p/n for up to 6 guests
+  R3000 p/n for up to 6 guests
   +R400 p/p p/n for guests 7–9
 
   Low season
-  R2500 p/n for up to 6 guests
+  R2700 p/n for up to 6 guests
   +R400 p/p p/n for guests 7–9
 
   **Cleaning fee**
@@ -1628,14 +1664,16 @@ amenities:
   - Peaceful seaside setting
   - Outdoor space
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   Peak season
-  R3500 p/n (Minimum 10 nights)
+  R3800 p/n (Minimum 10 nights)
 
   Shoulder season
-  R3000 p/n (Minimum 2 nights)
+  R3300 p/n (Minimum 2 nights)
 
   Off season
-  R2500 p/n (Minimum 2 nights)
+  R2700 p/n (Minimum 2 nights)
 
   **Cleaning fee**
   R1750 per stay
@@ -1702,14 +1740,16 @@ amenities:
   - Weber braai (covered patio)
   - Rechargeable light bulbs, candles, gas cylinder
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   Peak
-  R2750 p/n (Minimum 10 nights)
+  R3000 p/n (Minimum 10 nights)
 
   Shoulder
-  R1900 p/n
+  R2100 p/n
 
   Off season
-  R1600 p/n
+  R1800 p/n
 
   **Cleaning fee**
   R1500 per stay
@@ -1776,14 +1816,16 @@ amenities:
   - 3 bathrooms
   - Rechargeable light globes (load shedding)
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   Peak
-  R6000 p/n (Minimum 10 days)
+  R6600 p/n (Minimum 10 days)
 
   Shoulder
-  R4000 p/n (Minimum 2 days)
+  R4400 p/n (Minimum 2 days)
 
   Off season
-  R2700 p/n (Minimum 2 days)
+  R3000 p/n (Minimum 2 days)
 
   **Cleaning fee**
   R2000 per stay
@@ -1974,14 +2016,16 @@ amenities:
   - Books and reading material
   - Private entrance
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   **Peak**
   R4000 p/n (15 December to 15 January)
 
   **Shoulder**
-  R3000 p/n (16 January to 30 April, and 1 September to 14 December)
+  R2800 p/n (16 January to 30 April, and 1 September to 14 December)
 
   **Low**
-  R2200 p/n (1 May to 31 August)
+  R2000 p/n (1 May to 31 August)
 
   **Cleaning fee**
   R1600 per stay
@@ -2085,6 +2129,8 @@ amenities:
   - Single level, no stairs
   - Free off-street parking in the driveway
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   **Peak**
   R4200 p/n
 
@@ -2197,6 +2243,8 @@ amenities:
   - Double garage, two spaces
   - Single level, no stairs
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   **Peak**
   R5200 p/n
 
@@ -2300,6 +2348,8 @@ amenities:
   - Fire extinguisher
   - Private entrance
 rates_md: |
+  **2027 rates** (15 January 2027 to 15 January 2028)
+
   **Peak**
   R6000 p/n
 
