@@ -2,7 +2,6 @@ import type React from "react"
 import type { Metadata } from "next"
 import "./globals.css"
 import Navigation from "@/components/Navigation"
-import { OfferSpacer } from "@/components/OfferBar"
 import Footer from "@/components/Footer"
 import ScrollAnimations from "@/components/ScrollAnimations"
 import ScrollToTop from "@/components/ScrollToTop"
@@ -82,7 +81,6 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${playfairDisplay.variable} ${inter.variable}`}>
         <Navigation />
-        <OfferSpacer />
         <main>{children}</main>
         <Footer />
         <ScrollAnimations />

@@ -77,12 +77,6 @@ export default function Home() {
         <div className="relative z-10 text-center text-white container">
           <div className="flex flex-wrap justify-center gap-3 mb-6 fade-in-up">
             <Link
-              href="/stays/green-street-blue-view"
-              className="inline-block bg-amber-400 text-gray-900 text-sm font-semibold px-4 py-2 rounded-full hover:bg-amber-300 transition-colors"
-            >
-              Green Street, Blue View: 10% off 5+ nights until 17 Dec
-            </Link>
-            <Link
               href="/stays/art-deco"
               className="inline-block bg-amber-400 text-gray-900 text-sm font-semibold px-4 py-2 rounded-full hover:bg-amber-300 transition-colors"
             >
