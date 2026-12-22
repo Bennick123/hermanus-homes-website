@@ -1343,9 +1343,6 @@ rates_md: |
   Peak
   R3700 p/n (Minimum 10 nights over Dec/Jan)
 
-  Easter Special
-  R3100 p/n (3-night stay)
-
   Shoulder
   R3500 p/n (Minimum 2 nights)
 
